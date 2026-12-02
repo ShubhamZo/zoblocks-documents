@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\safety-plan\safety-plan.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/safety-plan/safety-plan.tsx. Edit that file, not this one.
 /**
  * SafetyPlan — the six steps, with the fifth one open.
  *

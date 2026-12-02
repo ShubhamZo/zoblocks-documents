@@ -5,7 +5,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\care-team-presence\care-team-presence.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/care-team-presence/care-team-presence.tsx. Edit that file, not this one.
 /**
  * CareTeamPresence — presence with clinical semantics.
  *

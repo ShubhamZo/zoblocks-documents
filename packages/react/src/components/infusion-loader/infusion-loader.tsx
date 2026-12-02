@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\infusion-loader\infusion-loader.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/infusion-loader/infusion-loader.tsx. Edit that file, not this one.
 /**
  * InfusionLoader — a capsule with a soft slug, named for the one device in a
  * hospital that displays a percentage and means it.

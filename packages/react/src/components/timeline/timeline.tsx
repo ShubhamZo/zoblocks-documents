@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\timeline\timeline.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/timeline/timeline.tsx. Edit that file, not this one.
 /**
  * Timeline — Ant Design v6's Timeline, with the accessibility it does not have.
  *

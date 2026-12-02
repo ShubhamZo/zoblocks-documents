@@ -5,7 +5,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\allergy-chip\allergy-chip.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/allergy-chip/allergy-chip.tsx. Edit that file, not this one.
 /**
  * AllergyChip — the chip that refuses to conflate how bad the last reaction
  * was with how bad the next one could be.

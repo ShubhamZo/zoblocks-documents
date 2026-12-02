@@ -5,7 +5,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\risk-indicator\risk-indicator.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/risk-indicator/risk-indicator.tsx. Edit that file, not this one.
 /**
  * RiskIndicator — a risk score that cannot be displayed without its date, its
  * drivers, and the fact that it is not a diagnosis.

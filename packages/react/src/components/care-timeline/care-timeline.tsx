@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\care-timeline\care-timeline.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/care-timeline/care-timeline.tsx. Edit that file, not this one.
 /**
  * CareTimeline — a chronology that states what it is a view of.
  *

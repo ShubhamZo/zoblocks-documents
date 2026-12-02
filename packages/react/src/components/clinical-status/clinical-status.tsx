@@ -5,7 +5,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\clinical-status\clinical-status.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/clinical-status/clinical-status.tsx. Edit that file, not this one.
 /**
  * ClinicalStatus — one status vocabulary for the whole library.
  *

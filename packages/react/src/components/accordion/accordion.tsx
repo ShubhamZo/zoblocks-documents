@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\accordion\accordion.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/accordion/accordion.tsx. Edit that file, not this one.
 /**
  * Accordion — a disclosure widget that can be read while it is closed.
  *

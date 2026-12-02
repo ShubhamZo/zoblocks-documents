@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry\zoblocks\chart-accordion\chart-accordion.tsx. Edit that file, not this one.
+// Generated from registry/zoblocks/chart-accordion/chart-accordion.tsx. Edit that file, not this one.
 /**
  * ChartAccordion — the record's sections, readable while closed.
  *
