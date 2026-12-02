@@ -7127,6 +7127,12 @@ export const CATALOG: ComponentDoc[] = [
             "required": false
           },
           {
+            "name": "events",
+            "type": "readonly CalendarDayEvent[]",
+            "description": "Events associated with individual dates. Multiple events per date are supported.",
+            "required": false
+          },
+          {
             "name": "fluid",
             "type": "boolean",
             "description": "Fills its container rather than sitting at its natural 252px.",
@@ -7136,6 +7142,12 @@ export const CATALOG: ComponentDoc[] = [
             "name": "footer",
             "type": "React.ReactNode",
             "description": "Rendered under the grid — relative-date chips, a clear action.",
+            "required": false
+          },
+          {
+            "name": "hideOutsideRange",
+            "type": "boolean",
+            "description": "Hide dates outside the inclusive min/max range.",
             "required": false
           },
           {
@@ -7250,6 +7262,18 @@ export const CATALOG: ComponentDoc[] = [
             "name": "range",
             "type": "DateRangeValue | null",
             "description": "The selected range, controlled. Only meaningful in `mode=\"range\"`.",
+            "required": false
+          },
+          {
+            "name": "recommendationVariant",
+            "type": "'icon' | 'outline' | 'fill'",
+            "description": "Visual treatment for recommended dates.",
+            "required": false
+          },
+          {
+            "name": "recommendedDates",
+            "type": "readonly CalendarDateRecommendation[]",
+            "description": "Dates recommended by the host, with an explanation for each.",
             "required": false
           },
           {
@@ -8927,6 +8951,13 @@ export const CATALOG: ComponentDoc[] = [
         "description": "Tab to the grid and move with the arrows; PageUp/PageDown change month, with Shift the year — which the legend exists to tell you. Exactly one cell is reachable by Tab, and every cell is named as its whole date plus its state: “Wednesday, 26 August 2026, 8 times available”, not “26”.",
         "group": "Calendars",
         "code": "<Calendar\n  now={today}\n  defaultValue={today}\n  load={openSlotCount}\n  unavailable={clinicClosed}\n  shortcuts={relativeDateOptions(today)}\n  showCustomPreset\n  hints\n  commit=\"explicit\"\n/>"
+      },
+      {
+        "id": "recommendations-events",
+        "title": "Recommended dates and scheduled events",
+        "description": "Recommended dates are highlighted with an outline and expose the reason, availability, and conflicts. Scheduled events are marked on their dates, with details available on interaction. A date can show both a recommendation and an event.",
+        "group": "Calendars",
+        "code": "<Calendar\n  now={today}\n  defaultValue={plainDate(2026, 11, 2)}\n  defaultMonth={{ y: 2026, m: 11 }}\n  recommendedDates={[\n    {\n      date: plainDate(2026, 11, 8),\n      reason: \"Patient preference\",\n      availability: \"Morning appointments available\",\n    },\n  ]}\n  events={[\n    {\n      date: plainDate(2026, 9, 10),\n      title: \"Follow-up appointment\",\n      time: \"09:30 AM\",\n    },\n  ]}\n  hints\n  commit=\"explicit\"\n/>"
       },
       {
         "id": "multiple",

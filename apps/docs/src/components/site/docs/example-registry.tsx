@@ -374,6 +374,7 @@ export const EXAMPLE_PREVIEWS: Readonly<
     "antd-migration": () => <DateDemo.FromAntd />,
     anatomy: () => <DateDemo.Anatomy />,
     calendar: () => <DateDemo.MonthCalendar />,
+    "recommendations-events": () => <DateDemo.RecommendationsEvents />,
     multiple: () => <DateDemo.Multiple />,
     range: () => <DateDemo.Range />,
     "range-panel": () => <DateDemo.RangePanel />,
