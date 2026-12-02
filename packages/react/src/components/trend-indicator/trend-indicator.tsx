@@ -5,7 +5,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/trend-indicator/trend-indicator.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\trend-indicator\trend-indicator.tsx. Edit that file, not this one.
 /**
  * TrendIndicator — a sparkline that refuses to draw a trend it cannot justify.
  *

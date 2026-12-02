@@ -5,7 +5,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/result-value/result-value.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\result-value\result-value.tsx. Edit that file, not this one.
 /**
  * ResultValue — a single observation, rendered so the four ways it can lie are
  * all impossible.

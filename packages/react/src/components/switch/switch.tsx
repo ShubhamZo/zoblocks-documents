@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/switch/switch.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\switch\switch.tsx. Edit that file, not this one.
 /**
  * Switch — the binary control, for a record that is shared, asynchronous, and
  * frequently missing the fact you are asking it about.

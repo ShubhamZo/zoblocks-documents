@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/recent-patient-stack/recent-patient-stack.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\recent-patient-stack\recent-patient-stack.tsx. Edit that file, not this one.
 /**
  * RecentPatientStack — a multi-chart workspace that makes the active patient
  * unmistakable, because the alternative is eleven identical browser tabs.

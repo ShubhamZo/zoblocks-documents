@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/pulse-loader/pulse-loader.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\pulse-loader\pulse-loader.tsx. Edit that file, not this one.
 /**
  * PulseLoader — an open heart with a rhythm line running through it.
  *

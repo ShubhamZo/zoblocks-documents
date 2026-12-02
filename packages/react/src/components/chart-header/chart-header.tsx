@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/chart-header/chart-header.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\chart-header\chart-header.tsx. Edit that file, not this one.
 /**
  * ChartHeader — patient context that collapses to a safety bar, not to a name.
  *

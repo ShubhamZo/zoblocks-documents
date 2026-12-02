@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/copilot/copilot.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\copilot\copilot.tsx. Edit that file, not this one.
 /**
  * Copilot — a floating clinical copilot, as copy-as-source.
  *

@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/chart-context-menu/chart-context-menu.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\chart-context-menu\chart-context-menu.tsx. Edit that file, not this one.
 /**
  * ChartContextMenu — a right-click menu that names what it is about before it
  * offers to change it.

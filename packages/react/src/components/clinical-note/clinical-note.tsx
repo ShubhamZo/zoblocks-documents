@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/clinical-note/clinical-note.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\clinical-note\clinical-note.tsx. Edit that file, not this one.
 /**
  * ClinicalNote — a note editor that knows who wrote every character.
  *

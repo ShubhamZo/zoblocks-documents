@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/rhythm-loader/rhythm-loader.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\rhythm-loader\rhythm-loader.tsx. Edit that file, not this one.
 /**
  * RhythmLoader — one PQRST complex on a baseline, swept like a monitor.
  *

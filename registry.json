@@ -505,7 +505,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/accordion/accordion.tsx",
+          "path": "registry\\zoblocks\\accordion\\accordion.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/accordion.tsx"
         }
@@ -532,7 +532,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/allergy-chip/allergy-chip.tsx",
+          "path": "registry\\zoblocks\\allergy-chip\\allergy-chip.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/allergy-chip.tsx"
         }
@@ -558,7 +558,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/breath-loader/breath-loader.tsx",
+          "path": "registry\\zoblocks\\breath-loader\\breath-loader.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/breath-loader.tsx"
         }
@@ -584,7 +584,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/care-team-presence/care-team-presence.tsx",
+          "path": "registry\\zoblocks\\care-team-presence\\care-team-presence.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/care-team-presence.tsx"
         }
@@ -612,7 +612,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/care-timeline/care-timeline.tsx",
+          "path": "registry\\zoblocks\\care-timeline\\care-timeline.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/care-timeline.tsx"
         }
@@ -639,7 +639,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/chart-accordion/chart-accordion.tsx",
+          "path": "registry\\zoblocks\\chart-accordion\\chart-accordion.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/chart-accordion.tsx"
         }
@@ -665,7 +665,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/chart-command-palette/chart-command-palette.tsx",
+          "path": "registry\\zoblocks\\chart-command-palette\\chart-command-palette.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/chart-command-palette.tsx"
         }
@@ -691,7 +691,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/chart-context-menu/chart-context-menu.tsx",
+          "path": "registry\\zoblocks\\chart-context-menu\\chart-context-menu.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/chart-context-menu.tsx"
         }
@@ -718,7 +718,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/chart-header/chart-header.tsx",
+          "path": "registry\\zoblocks\\chart-header\\chart-header.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/chart-header.tsx"
         }
@@ -751,7 +751,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/clinical-note/clinical-note.tsx",
+          "path": "registry\\zoblocks\\clinical-note\\clinical-note.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/clinical-note.tsx"
         }
@@ -777,7 +777,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/clinical-status/clinical-status.tsx",
+          "path": "registry\\zoblocks\\clinical-status\\clinical-status.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/clinical-status.tsx"
         }
@@ -804,7 +804,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/copilot/copilot.tsx",
+          "path": "registry\\zoblocks\\copilot\\copilot.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/copilot.tsx"
         }
@@ -830,7 +830,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/data-grid/data-grid.tsx",
+          "path": "registry\\zoblocks\\data-grid\\data-grid.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/data-grid.tsx"
         }
@@ -856,7 +856,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/date-picker/date-picker.tsx",
+          "path": "registry\\zoblocks\\date-picker\\date-picker.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/date-picker.tsx"
         }
@@ -882,7 +882,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/helix-loader/helix-loader.tsx",
+          "path": "registry\\zoblocks\\helix-loader\\helix-loader.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/helix-loader.tsx"
         }
@@ -908,7 +908,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/infusion-loader/infusion-loader.tsx",
+          "path": "registry\\zoblocks\\infusion-loader\\infusion-loader.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/infusion-loader.tsx"
         }
@@ -934,7 +934,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/provenance-chip/provenance-chip.tsx",
+          "path": "registry\\zoblocks\\provenance-chip\\provenance-chip.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/provenance-chip.tsx"
         }
@@ -961,7 +961,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/pulse-loader/pulse-loader.tsx",
+          "path": "registry\\zoblocks\\pulse-loader\\pulse-loader.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/pulse-loader.tsx"
         }
@@ -987,7 +987,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/recent-patient-stack/recent-patient-stack.tsx",
+          "path": "registry\\zoblocks\\recent-patient-stack\\recent-patient-stack.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/recent-patient-stack.tsx"
         }
@@ -1014,7 +1014,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/recorder/recorder.tsx",
+          "path": "registry\\zoblocks\\recorder\\recorder.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/recorder.tsx"
         }
@@ -1041,7 +1041,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/result-value/result-value.tsx",
+          "path": "registry\\zoblocks\\result-value\\result-value.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/result-value.tsx"
         }
@@ -1067,7 +1067,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/rhythm-loader/rhythm-loader.tsx",
+          "path": "registry\\zoblocks\\rhythm-loader\\rhythm-loader.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/rhythm-loader.tsx"
         }
@@ -1094,7 +1094,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/risk-indicator/risk-indicator.tsx",
+          "path": "registry\\zoblocks\\risk-indicator\\risk-indicator.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/risk-indicator.tsx"
         }
@@ -1121,7 +1121,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/safety-plan/safety-plan.tsx",
+          "path": "registry\\zoblocks\\safety-plan\\safety-plan.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/safety-plan.tsx"
         }
@@ -1147,7 +1147,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/switch/switch.tsx",
+          "path": "registry\\zoblocks\\switch\\switch.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/switch.tsx"
         }
@@ -1173,7 +1173,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/timeline/timeline.tsx",
+          "path": "registry\\zoblocks\\timeline\\timeline.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/timeline.tsx"
         }
@@ -1199,7 +1199,7 @@
       ],
       "files": [
         {
-          "path": "registry/zoblocks/trend-indicator/trend-indicator.tsx",
+          "path": "registry\\zoblocks\\trend-indicator\\trend-indicator.tsx",
           "type": "zoblocks:component",
           "target": "components/zoblocks/trend-indicator.tsx"
         }

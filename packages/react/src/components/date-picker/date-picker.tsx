@@ -7,7 +7,7 @@
 //
 // See content/decisions/0004-generated-component-metadata.md
 //
-// Generated from registry/zoblocks/date-picker/date-picker.tsx. Edit that file, not this one.
+// Generated from registry\zoblocks\date-picker\date-picker.tsx. Edit that file, not this one.
 /**
  * DatePicker — one temporal control, sixteen variants.
  *
